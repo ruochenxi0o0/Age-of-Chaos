@@ -1,0 +1,29 @@
+# Build outputs
+dist/
+*.exe
+*.pdb
+*.obj
+*.o
+*.lib
+
+# Zig caches
+.zig-cache/
+zig-cache/
+zig-out/
+
+# Local signing material (never commit)
+*.pfx
+*.p12
+*.cer
+*.key
+pfx-password*.txt
+
+# Release packages / raw assets
+*.zip
+*.bmp
+
+# Dev scratch
+_dev/
+tmp/
+__pycache__/
+*.log
